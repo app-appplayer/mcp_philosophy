@@ -1,3 +1,9 @@
+## [0.1.8] - 2026-12-02
+
+### Changed
+- `mcp_bundle` floor raised to `^0.4.16` (expression integer literals are integers).
+- README links to samples, lessons and the magazine.
+
 ## [0.1.7] - 2026-11-10 - No proposal that cannot move
 
 ### Fixed
